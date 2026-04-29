@@ -1,51 +1,40 @@
-# Prerequisites
-*.d
+# Игнорировать ВСЕ файлы в src, КРОМЕ папок ex00, ex01, ex02, ex03
+src/*
+!src/
+!src/ex00/
+!src/ex01/
+!src/ex02/
+!src/ex03/
+!src/ex04/
+!src/ex05/
+!src/ex06/
+!src/ex07/
+!src/ex08/
+!src/ex09/
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# В этих папках игнорировать все файлы, кроме
+src/*
+!src/*.py
+src/ex01/*
+!src/ex01/*
+!src/ex01/*.py
+!src/ex02/*
+!src/ex02/*.py
+!src/ex03/*
+!src/ex03/*.py
+!src/ex04/*
+!src/ex04/*.py
+!src/ex05/*
+!src/ex05/*.py
+!src/ex06/*
+!src/ex06/*.py
+!src/ex07/*
+!src/ex07/*.py
+!src/ex08/*
+!src/ex08/*.py
+!src/ex09/*
+!src/ex09/*.py
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Игнорировать системные файлы
+*.Zone.Identifier
+.DS_Store
