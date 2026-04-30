@@ -1,3 +1,5 @@
+# Выводит список из 8 имён типов данных
+# python3 ./ex00/data_types.py
 def data_types():
     my_int = 10
     my_str = "hello"

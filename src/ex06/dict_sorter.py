@@ -1,3 +1,5 @@
+# Выводит названия стран в порядке убывания числа, при равенстве — по алфавиту
+# python3 ./ex06/dict_sorter.py
 def dict_sorter():
     list_of_tuples = [
         ('Russia', '25'),

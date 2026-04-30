@@ -1,3 +1,5 @@
+# Создаёт файл employees.tsv и выводит персональное приветствие для указанного email
+# python3 ./ex08/letter_starter.py bradley.barcola@corp.com
 import sys
 
 def main():

@@ -1,3 +1,5 @@
+# Создаёт файл ds.tsv, где все запятые вне кавычек заменены на табуляции
+# python3 ./ex01/read_and_write.py
 def replace(line):
     vnutri_kav = False
     result = []

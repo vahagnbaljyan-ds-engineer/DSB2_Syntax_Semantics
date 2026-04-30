@@ -1,3 +1,5 @@
+# Выводит название компании и цену по тикеру или "Unknown ticker"
+# python3 ./ex03/ticker_symbols.py TSLA
 import sys
 
 def main():

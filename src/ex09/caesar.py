@@ -1,3 +1,6 @@
+# Выводит закодированную или декодированную строку по шифру Цезаря
+# python3 ./ex09/caesar.py encode 'ssh -i private.key user@school21.ru' 12
+# python3 ./ex09/caesar.py decode 'eet -u bduhmfq.wqk geqd@eotaax21.dg' 12
 import sys
 
 def main():

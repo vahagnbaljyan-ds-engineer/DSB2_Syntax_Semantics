@@ -1,3 +1,5 @@
+# Выводит цену акции по названию компании или "Unknown company"
+# python3 ./ex02/stock_prices.py Tesla
 import sys
 
 def main():

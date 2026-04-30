@@ -1,3 +1,8 @@
+# Для каждого выражения в строке выводит:
+# для тикера — "TICKER is a ticker symbol for Company",
+# для названия компании — "Company stock price is X",
+# иначе — "expression is an unknown company or an unknown ticker symbol"
+# python3 ./ex05/all_stocks.py 'TSLA , aPPle, Facebook'
 import sys
 
 def main():

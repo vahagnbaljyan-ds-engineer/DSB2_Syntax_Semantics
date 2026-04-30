@@ -1,3 +1,5 @@
+# Создаёт файл employees.tsv и выводит персональное приветствие для указанного email
+# python3 ./ex08/names_extractor.py ./ex08/employees.txt
 import sys
 def main():
     if len(sys.argv) != 2:

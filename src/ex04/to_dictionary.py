@@ -1,3 +1,5 @@
+# Выводит пары 'число' : 'страна' для каждого элемента списка кортежей
+# python3 ./ex04/to_dictionary.py
 def kortej():
     list_of_tuples = [
         ('Russia', '25'),
